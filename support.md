@@ -2,7 +2,7 @@
 
 ## Get help
 
-If you have a question, bug report, or feature request, email us at **bertoig@icloud.com**. We typically reply within a few days.
+If you have a question, bug report, or feature request, email us at **bertoiglesiasgonzalez@gmail.com**. We typically reply within a few days.
 
 ## Common questions
 
@@ -34,7 +34,7 @@ Group owners and admins can customize these per group.
 No. Once a match kicks off, predictions for that match are locked. Same for specials when the tournament starts.
 
 ### How do I delete my account?
-Email bertoig@icloud.com with the request and we'll delete your account and all data within 7 days.
+Email bertoiglesiasgonzalez@gmail.com with the request and we'll delete your account and all data within 7 days.
 
 ## Bug reports
 

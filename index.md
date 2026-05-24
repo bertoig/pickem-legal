@@ -6,7 +6,7 @@ This Privacy Policy explains what data Pickem ("the app", "we") collects, how we
 
 ## Who runs Pickem
 
-Pickem is an independent project run by Humberto Iglesias. Contact: bertoig@icloud.com.
+Pickem is an independent project run by Humberto Iglesias. Contact: bertoiglesiasgonzalez@gmail.com.
 
 ## Data we collect
 
@@ -44,7 +44,7 @@ Neither of these services receives identifying information beyond what's necessa
 You can:
 
 - **Access your data** — everything you've entered is visible in the app itself.
-- **Delete your account** — email us at bertoig@icloud.com and we will delete your account and all associated data within 7 days.
+- **Delete your account** — email us at bertoiglesiasgonzalez@gmail.com and we will delete your account and all associated data within 7 days.
 - **Export your data** — email us and we will send you a copy of your predictions and group memberships.
 
 ## Children
@@ -57,4 +57,4 @@ We may update this policy. The "last updated" date at the top will reflect any c
 
 ## Contact
 
-Questions about this policy? Email bertoig@icloud.com.
+Questions about this policy? Email bertoiglesiasgonzalez@gmail.com.
